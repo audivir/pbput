@@ -1,7 +1,8 @@
 # Changes here will be overwritten by Copier
-_commit: 5d84821
+_commit: 5970fc1
 _src_path: gh:audivir/copier-template
 description: Put typed data directly onto the macOS pasteboard from files or stdin
+forge: github
 github_org: audivir
 project_name: pbput
 project_slug: pbput
